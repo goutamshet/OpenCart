@@ -1,0 +1,55 @@
+Selenium Grid allows to run test on remote environment
+Selenium Grid contains Hub and Nodes
+Hub where test contain and Node is remote machine browsers and OS 
+Attach node info to hub, from hub we can control nodes 
+
+Standalone - making single machine as hub and node
+Distributed System - Different Nodes VM are attached to hubs
+
+Docker is containerization tool
+DockerHub (Remote Repo) maintains multiple images which is preconfigured(Software + OS)
+Dockerhub -> images -> locally downoload and create -> containers( where we can work)
+1 image = 1 container
+
+docker version / docker -v
+docker login
+docker info
+docker --help
+
+docker images
+docker pull ubuntu
+docker rmi <image id>
+
+docker ps -> lists running containers 
+docker run  <image name> create container / or if not present, it will download and creates image
+docker start <container id>
+docker stop < container id or name>
+docker rm <container id or name> #First need to stop container and remove
+docker run -it <container> to interact 
+
+docker stats -> memory and CPU
+docker system df -> disk usage
+docker system prune -f -> remove all stopped container at once
+
+3 images needed
+hub
+linux-firefox (node 1)
+linux-chrome (node 2)
+
+to create network
+docker network grid
+
+to create hub
+docker run -d -p 4442-4444:4442-4444 --net grid(network name) --name selenium-hub(node name) selenuim/hub(image name)
+
+instead of running docker commands manually we can  use yaml file to execute docker commands
+get file location of yaml and use
+docker-compose up
+
+
+docker-compose scale chrome=3
+
+pom.xml -> download dependency jar and plugins to compile and run the project
+
+maven compiler plugin  - compile 
+maven surefire plugind - running

@@ -1,0 +1,79 @@
+2026-08-23 19:06:40,092 - [Error] java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
+	at utilities.DataProviders.getData(DataProviders.java:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:54)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeDataProvider(MethodInvocationHelper.java:159)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:809)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+	at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+	at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:959)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+2026-08-23 19:06:40,374 - [TestNG] Time taken by org.testng.reporters.jq.Main@4525d1d3: 186 ms
+2026-08-23 19:06:40,388 - [TestNG] Time taken by org.testng.reporters.FailedReporter@5eeedb60: 14 ms
+2026-08-23 19:06:40,396 - [TestNG] Time taken by org.testng.reporters.XMLReporter@30af7377: 7 ms
+2026-08-23 19:06:40,402 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@72ed9aad: 6 ms
+2026-08-23 19:06:40,409 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@18a645fd: 7 ms
+2026-08-23 19:06:40,409 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6090f3ca: 0 ms
+2026-08-23 19:07:01,225 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
+2026-08-23 19:09:37,003 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
+2026-08-23 19:09:43,630 - ****** Started TC003_LoginDDT ******* 
+2026-08-23 19:09:46,050 - ****** Completed TC003_LoginDDT ******* 
+2026-08-23 19:09:46,050 - ****** Started TC003_LoginDDT ******* 
+2026-08-23 19:10:06,848 - ****** Completed TC003_LoginDDT ******* 
+2026-08-23 19:10:06,852 - ****** Started TC003_LoginDDT ******* 
+2026-08-23 19:10:30,980 - ****** Completed TC003_LoginDDT ******* 
+2026-08-23 19:10:30,981 - ****** Started TC003_LoginDDT ******* 
+2026-08-23 19:10:52,432 - ****** Completed TC003_LoginDDT ******* 
+2026-08-23 19:11:18,091 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
+2026-08-23 19:11:25,392 - ****** Started TC003_LoginDDT ******* 
+2026-08-23 19:11:28,377 - ****** Completed TC003_LoginDDT ******* 
+2026-08-23 19:11:28,383 - ****** Started TC003_LoginDDT ******* 
+2026-08-23 19:11:50,667 - ****** Completed TC003_LoginDDT ******* 
+2026-08-23 19:11:50,682 - ****** Started TC003_LoginDDT ******* 
+2026-08-23 19:12:12,569 - ****** Completed TC003_LoginDDT ******* 
+2026-08-23 19:12:12,577 - ****** Started TC003_LoginDDT ******* 
+2026-08-23 21:56:11,580 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-23 21:56:51,757 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-23 21:58:51,027 - ***** Starting TC002_LoginTest ***** 
+2026-08-23 21:58:54,186 - ***** Completed TC002_LoginTest ***** 
+2026-08-23 22:06:18,526 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-23 22:06:24,853 - ***** Starting TC002_LoginTest ***** 
+2026-08-23 22:06:28,375 - ***** Completed TC002_LoginTest ***** 
+2026-08-23 22:07:27,692 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+

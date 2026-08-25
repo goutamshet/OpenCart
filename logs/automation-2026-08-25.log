@@ -1,0 +1,108 @@
+2026-08-23 22:07:32,823 - ***** Starting TC001_AccountRegistrationTest *****
+2026-08-23 22:07:33,131 - Clicked on My Account Link
+2026-08-23 22:07:33,788 - Clicked on Register Link
+2026-08-23 22:07:33,852 - Providing customer details
+2026-08-23 22:07:38,076 - Validating expected message
+2026-08-23 22:07:38,131 - *****Completed*****
+2026-08-23 22:07:43,448 - ***** Starting TC002_LoginTest ***** 
+2026-08-23 22:07:46,249 - ***** Completed TC002_LoginTest ***** 
+2026-08-23 22:08:42,435 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-23 22:09:16,415 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-23 22:11:21,969 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-24 00:15:04,069 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-24 00:17:04,602 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-24 00:19:16,002 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-24 00:19:36,795 - ***** Starting TC001_AccountRegistrationTest *****
+2026-08-24 00:19:37,147 - Clicked on My Account Link
+2026-08-24 00:19:38,816 - Clicked on Register Link
+2026-08-24 00:19:38,831 - Providing customer details
+2026-08-24 00:19:41,927 - Validating expected message
+2026-08-24 00:19:41,963 - *****Completed*****
+2026-08-24 00:19:50,423 - ***** Starting TC002_LoginTest ***** 
+2026-08-24 00:19:53,039 - ***** Completed TC002_LoginTest ***** 
+2026-08-24 00:22:12,853 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-24 00:22:26,100 - ***** Starting TC001_AccountRegistrationTest *****
+2026-08-24 00:22:26,505 - Clicked on My Account Link
+2026-08-24 00:22:30,569 - Clicked on Register Link
+2026-08-24 00:22:30,575 - Providing customer details
+2026-08-24 00:22:35,328 - Validating expected message
+2026-08-24 00:22:35,408 - *****Completed*****
+2026-08-24 00:22:43,733 - ***** Starting TC002_LoginTest ***** 
+2026-08-24 00:42:37,600 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-24 00:42:52,708 - ***** Starting TC001_AccountRegistrationTest *****
+2026-08-24 00:42:52,852 - Clicked on My Account Link
+2026-08-24 00:43:13,572 - Clicked on Register Link
+2026-08-24 00:43:13,576 - Providing customer details
+2026-08-24 00:43:15,873 - Validating expected message
+2026-08-24 00:43:15,913 - *****Completed*****
+2026-08-24 00:43:28,569 - ***** Starting TC002_LoginTest ***** 
+2026-08-24 15:50:52,282 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
+2026-08-24 15:51:09,217 - ****** Started TC003_LoginDDT ******* 
+2026-08-24 15:51:12,133 - ****** Completed TC003_LoginDDT ******* 
+2026-08-24 15:51:12,179 - ****** Started TC003_LoginDDT ******* 
+2026-08-24 15:51:32,907 - ****** Completed TC003_LoginDDT ******* 
+2026-08-24 15:51:32,914 - ****** Started TC003_LoginDDT ******* 
+2026-08-24 15:51:54,867 - ****** Completed TC003_LoginDDT ******* 
+2026-08-24 15:51:54,880 - ****** Started TC003_LoginDDT ******* 
+2026-08-25 10:53:44,242 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\docker-selenium.xml
+
+2026-08-25 10:54:47,822 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\docker-selenium.xml
+
+2026-08-25 15:40:22,476 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
+2026-08-25 17:42:50,483 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
+2026-08-25 17:45:22,855 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
+2026-08-25 17:46:48,620 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
+2026-08-25 17:47:29,606 - ****** Started TC003_LoginDDT ******* 
+2026-08-25 17:47:33,271 - ****** Completed TC003_LoginDDT ******* 
+2026-08-25 17:47:33,291 - ****** Started TC003_LoginDDT ******* 
+2026-08-25 17:47:55,101 - ****** Completed TC003_LoginDDT ******* 
+2026-08-25 17:47:55,105 - ****** Started TC003_LoginDDT ******* 
+2026-08-25 17:48:15,833 - ****** Completed TC003_LoginDDT ******* 
+2026-08-25 17:48:15,838 - ****** Started TC003_LoginDDT ******* 
+2026-08-25 17:55:16,084 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
+2026-08-25 17:55:25,599 - ****** Started TC003_LoginDDT ******* 
+2026-08-25 17:55:28,601 - ****** Completed TC003_LoginDDT ******* 
+2026-08-25 17:55:28,622 - ****** Started TC003_LoginDDT ******* 
+2026-08-25 17:55:50,186 - ****** Completed TC003_LoginDDT ******* 
+2026-08-25 17:55:50,186 - ****** Started TC003_LoginDDT ******* 
+2026-08-25 17:56:12,954 - ****** Completed TC003_LoginDDT ******* 
+2026-08-25 17:56:12,970 - ****** Started TC003_LoginDDT ******* 
+2026-08-25 18:05:53,998 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
+2026-08-25 18:27:21,126 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\grouping.xml
+
+2026-08-25 18:48:51,189 - [TestNG] Running:
+  C:\Users\HP\eclipse-workspace\OpenCart\Master.xml
+
